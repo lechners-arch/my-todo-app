@@ -145,17 +145,7 @@ async function updateScreen() {
   form.hidden = !loggedIn;
   list.hidden = !loggedIn;
   logoutButton.hidden = !loggedIn; 
-loginForm.hidden = loggedIn;
-  
-form.hidden = !loggedIn;
-  
-list.hidden = !loggedIn;
-  
-logoutButton.hidden = !loggedIn;
 
-  if (loggedIn) {
-    loadTodos();
-  }
 }
 loginForm.addEventListener("submit", async function (event) {
   
