@@ -27,8 +27,26 @@ padding-left: 0;
 <body>
     
 <h1>BlerghIt</h1>
+ 
+<form id="login-form" hidden>
+      
+<label for="email-input">Email</label>
+      
+<input id="email-input" type="email" autocomplete="username" required>
+      
+<label for="password-input">Password</label>
+      
+<input id="password-input" type="password" autocomplete="current-password" required>
+      
+<button>Log in</button>
     
-<form id="task-form">
+</form>
+    
+<p id="login-message"></p>
+    
+<button id="logout-button" hidden>Log out</button>
+    
+<form id="task-form" hidden>
       
 <label for="task-input">New task</label>
       
@@ -39,7 +57,8 @@ padding-left: 0;
 </form>
     
 <ul id="task-list"></ul>
-    
+   
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>    
 <script src="app.js"></script>
   
 </body>
